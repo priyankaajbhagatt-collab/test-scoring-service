@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test-scoring-service
+  description: api for test-scoring-service
+  annotations:
+    github.com/project-slug: priyankaajbhagatt-collab/test-scoring-service
+    backstage.io/techdocs-ref: dir:.
+  tags:
+    - python
+    - fastapi
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:guest
+  system: ai-insights
